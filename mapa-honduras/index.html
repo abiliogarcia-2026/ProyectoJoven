@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Centros Educativos - Honduras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Centros Educativos - Honduras</h1>
+  <input type="text" id="searchBox" placeholder="Buscar ubicación...">
+</header>
+
+<div id="map"></div>
+
+<section class="lista">
+  <h2>Listado de Centros Educativos</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>No.</th>
+        <th>Centro Educativo</th>
+        <th>Municipio</th>
+        <th>Departamento</th>
+      </tr>
+    </thead>
+    <tbody id="tablaCentros"></tbody>
+  </table>
+</section>
+
+<script src="script.js"></script>
+
+<!-- 🔴 REEMPLAZAR CON TU API KEY -->
+<script async
+  src="https://maps.googleapis.com/maps/api/js?key=TU_API_KEY&libraries=places&callback=initMap">
+</script>
+
+</body>
+</html>
